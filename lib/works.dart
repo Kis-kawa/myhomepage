@@ -7,40 +7,40 @@ import 'package:myhomepage/widgets/decorated_page_title.dart';
 import 'package:myhomepage/widgets/work_card.dart';
 
 List<WorkItem> getWorks(L10n l10n) => [
-  WorkItem(
-    title: l10n.workRabbitTitle,
-    imageAsset: "assets/images/works_thumbnail_01.webp",
-    description: l10n.workRabbitDesc,
-    techStack: const ["Unity", "C#", "Blender"],
-    externalUrl: "https://kis-kawa.github.io/myhomepage/unity/",
-    isComingSoon: false,
-  ),
-  WorkItem(
-    title: l10n.workTimerTitle,
-    imageAsset: "assets/images/works_thumbnail_02.webp",
-    description: l10n.workTimerDesc,
-    techStack: const ["Flutter", "Dart", "Riverpod", "GoRouter"],
-    githubUrl: "https://github.com/Kis-kawa/future-workshop",
-    externalUrl: "https://kis-kawa.github.io/myhomepage/judo-timer/",
-    isComingSoon: false,
-  ),
-  WorkItem(
-    title: l10n.workEtcTitle,
-    imageAsset: "assets/images/works_thumbnail_03.webp",
-    description: l10n.workEtcDesc,
-    techStack: const ["JavaScript", "Canvas API", "Python"],
-    externalUrl: "https://kis-kawa.github.io/myhomepage/etc/",
-    isComingSoon: false,
-  ),
-  WorkItem(
-    title: l10n.workMineTitle,
-    imageAsset: "assets/images/works_thumbnail_04.webp",
-    description: l10n.workMineDesc,
-    techStack: const ["Dart", "Flutter"],
-    externalUrl: "https://kis-kawa.github.io/myhomepage/mine/",
-    isComingSoon: false,
-  ),
-];
+      WorkItem(
+        title: l10n.workEtcTitle,
+        imageAsset: "assets/images/works_thumbnail_03.webp",
+        description: l10n.workEtcDesc,
+        techStack: const ["JavaScript", "Canvas API", "Python"],
+        externalUrl: "https://kis-kawa.github.io/myhomepage/etc/",
+        isComingSoon: false,
+      ),
+      WorkItem(
+        title: l10n.workTimerTitle,
+        imageAsset: "assets/images/works_thumbnail_02.webp",
+        description: l10n.workTimerDesc,
+        techStack: const ["Flutter", "Dart", "Riverpod", "GoRouter"],
+        githubUrl: "https://github.com/Kis-kawa/future-workshop",
+        externalUrl: "https://kis-kawa.github.io/myhomepage/judo-timer/",
+        isComingSoon: false,
+      ),
+      WorkItem(
+        title: l10n.workMineTitle,
+        imageAsset: "assets/images/works_thumbnail_04.webp",
+        description: l10n.workMineDesc,
+        techStack: const ["Dart", "Flutter"],
+        externalUrl: "https://kis-kawa.github.io/myhomepage/mine/",
+        isComingSoon: false,
+      ),
+      WorkItem(
+        title: l10n.workRabbitTitle,
+        imageAsset: "assets/images/works_thumbnail_01.webp",
+        description: l10n.workRabbitDesc,
+        techStack: const ["Unity", "C#", "Blender"],
+        externalUrl: "https://kis-kawa.github.io/myhomepage/unity/",
+        isComingSoon: false,
+      ),
+    ];
 
 class WorksGridSection extends StatelessWidget {
   const WorksGridSection({super.key});
