@@ -15,3 +15,9 @@ flutter build web --wasm --base-href /myhomepage/ -o docs
 > **Note:** Make sure to keep `docs/404.html`.
 >
 > Because this is a Single Page Application (SPA), direct access to subpage URLs cannot be resolved as static files on GitHub Pages. When a page is not found, GitHub Pages serves `docs/404.html` (which serves `/home`).
+
+works products
+
+```sh
+flutter build web --wasm --base-href /myhomepage/mine/
+```
